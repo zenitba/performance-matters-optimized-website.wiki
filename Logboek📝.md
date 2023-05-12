@@ -72,3 +72,11 @@ Vandaag zouden de opdrachtgevers langskomen feedback geven op de websites maar h
 
 ### Gezamelijke Wiki
 >https://github.com/r20222/performance-matters-optimized-website
+
+## W3 VRIJDAG 12-5-2023✅
+
+Vandaag is de afronding van de sprint we hebben vandaag een kampvuursessie gedaan waar we feedback aan elkaar gaven dit deden we doormidddel van tips en tops op memo's schrijven en dit bespreken.
+
+**Hier waren mijn tips en tops.**
+
+<img width="428" alt="Schermafbeelding 2023-05-12 om 10 55 36" src="https://github.com/zenitba/performance-matters-optimized-website/assets/112856019/42519d74-f62c-4689-b648-cc9a38e32528">
