@@ -63,6 +63,8 @@ Ik heb een onderzoek gedaan over de verschillende laders en heb uiteindelijk een
 
 Vandaag gingen Roelie en ik de puntjes op de i zetten doormiddel van de code nog nachecken de website testen en wat we nog kunnen verbeteren. Roelie had nog beetje layout shifting van haar img en de loader heeft dat voor haar gefixt we hadden nog een Lazy loading en responsive image toegevoegd op de afbeeldingen die dat nog miste.
 
+We hebben nog de gezamenlijke wiki afgemaakt iedereen heeft bij bouwen zijn gedeelte geschreven en bij ontwerpen zie je ook iedereen zijn individuele schets, en Figma ontwerp.
+
 ## W3 DONDERDAG 11-5-2023✅
 
 Vandaag zouden de opdrachtgevers langskomen feedback geven op de websites maar helaas is 1 van de opdrachtgever ziek dus ze komen volgende week langs als ze zich wat beter voelen.
